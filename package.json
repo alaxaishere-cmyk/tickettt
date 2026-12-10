@@ -1,0 +1,17 @@
+{
+  "name": "tickettt",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Premium Discord ticket bot — 100% serverless, hosted on Vercel",
+  "scripts": {
+    "register": "node scripts/register-commands.js",
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "tweetnacl": "^1.0.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
