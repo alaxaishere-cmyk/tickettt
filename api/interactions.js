@@ -406,7 +406,13 @@ async function run(payload, ctx) {
 
 export default async function handler(req, res) {
   if (req.method === 'GET') {
-    return res.status(200).json({ ok: true, bot: 'TicketTT', runtime: 'vercel-serverless' });
+    return res.status(200).json({
+      ok: true,
+      bot: 'TicketTT',
+      runtime: 'vercel-serverless',
+      public_key_set: !!process.env.DISCORD_PUBLIC_KEY,
+      bot_token_set: !!process.env.DISCORD_BOT_TOKEN,
+    });
   }
   if (req.method !== 'POST') return res.status(405).json({ error: 'method not allowed' });
 
